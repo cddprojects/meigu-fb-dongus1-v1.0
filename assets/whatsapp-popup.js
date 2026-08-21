@@ -25,7 +25,7 @@
     host.innerHTML = [
       '<div class="hz-whatsapp" data-hz-whatsapp>',
       
-      '<button class="hz-whatsapp__trigger" ',
+      '<button class="hz-whatsapp__trigger" id="wag1"',
       'type="button" ',
       'aria-label="Chat with us on WhatsApp" ',
       'data-hz-whatsapp-open>',
