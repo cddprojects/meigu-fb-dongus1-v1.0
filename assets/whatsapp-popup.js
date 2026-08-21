@@ -48,6 +48,18 @@
     document.body.appendChild(root);
   }
 
+  // DEBUG / FORCE ID
+  var testButton = root.querySelector("[data-hz-whatsapp-open]");
+
+  if (testButton) {
+    testButton.setAttribute("id", "wag1");
+  }
+
+  console.log(
+    "WHATSAPP JS EXECUTED",
+    testButton,
+    testButton ? testButton.id : "NO BUTTON"
+  );
 
   // =========================
   // Redirect to WhatsApp
